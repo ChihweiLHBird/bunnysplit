@@ -8,4 +8,4 @@
 - `CLOUDFLARE_ACCOUNT_ID` is read from the environment, not committed config.
 - `requirements.in` declares direct ranges; `requirements.txt` locks the complete Linux x86_64 / CPython 3.14 graph with hashes and binary-only installation. Regenerate it with the documented `uv pip compile` command and verify with `pip --require-hashes`.
 - Minimal local verification for infra-only changes: `python -m py_compile __main__.py`.
-- If repository behavior contradicts this file, patch `infra/AGENTS.md` in the same change and preserve the `infra/CLAUDE.md` symlink.
+- If repository behavior contradicts this file, patch `infra/AGENTS.md` in the same change.
